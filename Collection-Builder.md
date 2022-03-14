@@ -1,0 +1,2 @@
+This page include technical documentation about Collection Builder(CB). It includes a description of CB and goes into detail about the code. It also discusses where our code deviates from static CB. Finally, it includes a few notes about updating CB as information is added to the collection.
+***
