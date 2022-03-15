@@ -8,4 +8,4 @@ If this is your first time setting up deepsouthdh or the smithpapers, ensure tha
 * Git (version control system)
 * A Text editor (we have a number of recommendations in our software section)
 
-Please refer to the [Software wiki](https://github.com/DeepSouthDH/deepsouthdh.github.io/wiki/Software) for a full list of recommended software as well as installation tips and more robust documentation.
+The Collection Builder team has put together robust documentation for installing the various software dependencies. Please check them out [here](https://collectionbuilder.github.io/cb-docs/docs/software/). If you encounter any issues, Google is your friend! That being said, feel free to reach out and we will try to help debug!
