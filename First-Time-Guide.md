@@ -8,4 +8,20 @@ If this is your first time setting up deepsouthdh or the smithpapers, ensure tha
 * Git (version control system)
 * A Text editor (we have a number of recommendations in our software section)
 
-The Collection Builder team has put together robust documentation for installing the various software dependencies. Please check them out [here](https://collectionbuilder.github.io/cb-docs/docs/software/). If you encounter any issues, Google is your friend! That being said, feel free to reach out and we will try to help debug!
+The Collection Builder team has put together robust documentation for installing the various software dependencies. Please check them out [here](https://collectionbuilder.github.io/cb-docs/docs/software/). 
+
+If you encounter any issues, Google is your friend! 
+
+Feel free to reach out and we will try to help debug!
+***
+To begin, [navigate](http://www1.cs.columbia.edu/~sedwards/classes/2017/1102-spring/Command%20Prompt%20Cheatsheet.pdf) to the working directory of your choice and clone either the deepsouthdh.github.io or smithpapers.github.io repos, navigate into that directory, install the bundler gem, and install the remaining necessary gems. We will then start jekyll. 
+
+The commands will look something like this:
+```
+cd /mydirectory/
+git clone https://github.com/DeepSouthDH/deepsouthdh.github.io.git
+cd deepdouthdh.github.io.git
+gem install bundler
+bundle install
+bundle exec jekyll serve
+```
