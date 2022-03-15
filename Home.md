@@ -1,4 +1,4 @@
-Welcome to the deepsouthdh.github.io wiki!
+Welcome to the deepsouthdh.github.io wiki! Please feel free to reach out with any questions: deepsouthdh@gmail.com.
 
 This page hosts the Deep South DH Technical Documentation.
 
