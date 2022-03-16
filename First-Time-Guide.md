@@ -25,3 +25,5 @@ gem install bundler
 bundle install
 bundle exec jekyll serve
 ```
+
+At this point the jekyll site should be running at `http://127.0.0.1:4000/`
