@@ -6,7 +6,7 @@ The Smith Papers is a [jekyll](https://jekyllrb.com/) page that utilizes the [Co
 
 
 ***
-A truncated tree is below (snapshot taken on 3/16/22)):
+A truncated tree is below (snapshot taken on 3/16/22):
 ```
 ├── 404.html
 ├── Gemfile
