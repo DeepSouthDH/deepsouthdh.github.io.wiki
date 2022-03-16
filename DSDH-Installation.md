@@ -4,7 +4,7 @@ This page contains information for getting up and running with deepsouthdh.githu
 ***
 At its core, deepsouthdh.github.io is a jekyll site with a customized theme that gives it a unique feel. Please refer to the [DSDH technical notes](https://github.com/DeepSouthDH/deepsouthdh.github.io/wiki/DSDH-Technical-Notes) for more information about the theme and making changes to the site. 
 
-To install deepsouthdh.github.io [navigate](http://www1.cs.columbia.edu/~sedwards/classes/2017/1102-spring/Command%20Prompt%20Cheatsheet.pdf) to the working directory of your choice and clone either the deepsouthdh.github.io or smithpapers.github.io repos, navigate into that directory, install the bundler gem, and install the remaining necessary gems. We will then start jekyll. 
+To install deepsouthdh.github.io [navigate](http://www1.cs.columbia.edu/~sedwards/classes/2017/1102-spring/Command%20Prompt%20Cheatsheet.pdf) to the working directory of your choice and clone the deepsouthdh.github.io repo, navigate into that directory, install the bundler gem, and install the remaining necessary gems. We will then start jekyll. 
 
 The commands will look something like this:
 ```
