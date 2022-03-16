@@ -1,4 +1,4 @@
-This page contains information for getting up and running with deepsouthdh.github.io. It also contains information for pushing, branching, and merging.
+This page contains information for getting up and running with deepsouthdh.github.io.
 ***
 ## DeepSouth DH Installation
 ***
