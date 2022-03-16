@@ -4,6 +4,15 @@ This page contains technical notes for deepsouthdh.github.io. This includes info
 ***
 deepsouthdh.dh.github.io is a [jekyll](https://jekyllrb.com/) site built using a unique theme, [startbootstrap-clean-blog](https://github.com/startbootstrap/startbootstrap-clean-blog). 
 
+A few sporadic notes are below:
+
+* Place images in assets directory
+* Look in home.html to edit number of posts that are displayed on home page
+* Look in config.yml to edit things such as description, etc
+* Because this site is a modified jekyll blog, google will solve most issues
+* Remember to follow git commands (check which branch you are on before you pull or commit)
+
+***
 A truncated tree (snapshot taken on 3/16/22) is below:
 
 ```
