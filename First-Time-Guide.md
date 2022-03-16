@@ -27,3 +27,5 @@ bundle exec jekyll serve
 ```
 
 At this point the jekyll site should be running at `http://127.0.0.1:4000/`
+
+You are now free to make edits to the code. These changes will be reflected on your local instance. Once you are happy with your changes, please refer to our [git page](https://github.com/DeepSouthDH/deepsouthdh.github.io/wiki/Git-Github) for best deployment practices.
