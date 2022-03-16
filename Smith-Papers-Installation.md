@@ -2,7 +2,7 @@ This page includes information to get up and running with the smithpapers.github
 ***
 ## Smith Family Papers Installation
 ***
-smithpapers.github.io is a jekyll site that utilizes the (Collection Builder)[https://collectionbuilder.github.io/] theme to allow us to create digital collections. Please refer to the [Smith Papers technical notes](https://github.com/DeepSouthDH/deepsouthdh.github.io/wiki/smithpapers-Technical-Notes) for more information about Collection Builder and intricacies of the site. 
+smithpapers.github.io is a jekyll site that utilizes the [Collection Builder](https://collectionbuilder.github.io/) theme to allow us to create digital collections. Please refer to the [Smith Papers technical notes](https://github.com/DeepSouthDH/deepsouthdh.github.io/wiki/smithpapers-Technical-Notes) for more information about Collection Builder and intricacies of the site. 
 
 To install smithpapers.github.io [navigate](http://www1.cs.columbia.edu/~sedwards/classes/2017/1102-spring/Command%20Prompt%20Cheatsheet.pdf) to the working directory of your choice and clone the smithpapers.github.io repo, navigate into that directory, install the bundler gem, and install the remaining necessary gems. We will then start jekyll. 
 
