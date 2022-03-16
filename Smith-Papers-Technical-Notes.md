@@ -1,2 +1,131 @@
 This page contains technical notes about smithpapers.github.io. It contains information about collection builder, the folder structure, our code, etc.
 ***
+## Smith Papers Technical Notes
+***
+The Smith Papers is a [jekyll](https://jekyllrb.com/) page that utilizes the [Collection Builder](https://collectionbuilder.github.io/) theme. Specifically, our project uses [Collection Builder's GH Pages](https://collectionbuilder.github.io/gh/) theme. It has been customized to meet our needs and thus has a few quirks.
+
+
+***
+A truncated tree is below (snapshot taken on 3/16/22)):
+```
+├── 404.html
+├── Gemfile
+├── Gemfile.lock
+├── LICENSE
+├── README.md
+├── _config.yml
+├── _data
+│   ├── config-browse.csv
+│   ├── config-map.csv
+│   ├── config-metadata.csv
+│   ├── config-nav.csv
+│   ├── config-search.csv
+│   ├── config-table.csv
+│   ├── config-theme-colors.csv
+│   ├── demo-metadata.csv
+│   ├── metadata-template.csv
+│   ├── smithpapers.csv
+│   └── theme.yml
+├── _includes
+│   ├── cb
+│   │   ├── about_the_about.md
+│   │   ├── credits.html
+│   │   └── feature_options.md
+│   ├── collection-banner.html
+│   ├── collection-nav.html
+│   ├── data-download-modal.html
+│   ├── feature
+│   │   ├── alert.html
+│   │   ├── audio.html
+│   │   ├── button.html
+│   │   ├── card.html
+│   │   ├── cloud.html
+│   │   ├── image.html
+│   │   ├── jumbotron.html
+│   │   ├── modal.html
+│   │   ├── nav-menu.html
+│   │   ├── pdf.html
+│   │   ├── timelinejs.html
+│   │   └── video.html
+│   ├── foot.html
+│   ├── footer.html
+│   ├── head
+│   │   ├── analytics.html
+│   │   ├── head.html
+│   │   └── page-meta.html
+│   ├── image
+│   │   └── featured-image.html
+│   ├── index
+│   │   ├── carousel.html
+│   │   ├── data-download.html
+│   │   ├── description.html
+│   │   ├── documents.html
+│   │   ├── featured-terms.html
+│   │   ├── objects.html
+│   │   └── time.html
+│   ├── js
+│   │   ├── browse-js.html
+│   │   ├── cloud-js.html
+│   │   ├── gallery-js.html
+│   │   ├── item-js.html
+│   │   ├── lunr-js.html
+│   │   ├── map-js.html
+│   │   ├── table-js.html
+│   │   └── timeline-js.html
+│   ├── nav-search-lunr.html
+│   └── scroll-to-top.html
+├── _layouts
+│   ├── about.html
+│   ├── browse.html
+│   ├── cloud.html
+│   ├── data.html
+│   ├── default.html
+│   ├── full-width-page.html
+│   ├── home-infographic.html
+│   ├── item.html
+│   ├── map.html
+│   ├── page.html
+│   ├── search.html
+│   ├── timeline.html
+│   └── timelinejs.html
+├── _sass
+│   ├── _custom.scss
+├── _site
+├── assets
+├── docs
+│   ├── create-favicon.md
+│   ├── create-thumbs.md
+│   ├── google.md
+│   ├── metadata-info.csv
+│   └── metadata-template.csv
+├── favicon.ico
+├── index.md
+├── objects
+│   ├── DeepSouthlogo.png
+│   ├── README.md
+│   ├── W_Fant_horizontal.png
+│   ├── W_Fant_horizontal_white.png
+│   ├── demo_001.jpg
+│   ├── demo_002.pdf
+│   ├── demo_003.mp3
+│   ├── demo_004.jpg
+│   ├── mhc-Publicizing_Your_Event.pdf
+│   ├── mhc-black.png
+│   ├── mhc-color.png
+│   ├── test.png
+│   ├── test1.jpg
+│   └── transcripts_full.zip
+├── pages
+│   ├── about.md
+│   ├── browse.md
+│   ├── data.md
+│   ├── google-search.md
+│   ├── item.md
+│   ├── locations.md
+│   ├── map.md
+│   ├── search.md
+│   ├── subjects.md
+│   ├── timeline.md
+│   └── timelinejs.md
+└── sitemap.xml
+```
