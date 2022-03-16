@@ -2,7 +2,13 @@ This page contains technical notes about smithpapers.github.io. It contains info
 ***
 ## Smith Papers Technical Notes
 ***
-The Smith Papers is a [jekyll](https://jekyllrb.com/) page that utilizes the [Collection Builder](https://collectionbuilder.github.io/) theme. Specifically, our project uses [Collection Builder's GH Pages](https://collectionbuilder.github.io/gh/) theme. It has been customized to meet our needs and thus has a few quirks.
+The Smith Papers is a [jekyll](https://jekyllrb.com/) page that utilizes the [Collection Builder](https://collectionbuilder.github.io/) theme. Specifically, our project uses [Collection Builder's GH Pages](https://collectionbuilder.github.io/gh/) theme. It has been customized to meet our needs and thus has a few quirks. Specifically, we link directly to MUW's athenacommons rather than host the images on github and we include the ability to download transcribed text.
+
+The Collection Builder team has put together robust [documentation](https://collectionbuilder.github.io/cb-docs/). Please look refer to their documentation if any of the following does not help.
+
+* To update the data on site, change `_data/smithpapers.csv`
+* To update the transcripts, change `objects/tanscripts_full.zip`
+* To images should be placed in the `objects` directory
 
 
 ***
@@ -101,20 +107,6 @@ A truncated tree is below (snapshot taken on 3/16/22):
 ├── favicon.ico
 ├── index.md
 ├── objects
-│   ├── DeepSouthlogo.png
-│   ├── README.md
-│   ├── W_Fant_horizontal.png
-│   ├── W_Fant_horizontal_white.png
-│   ├── demo_001.jpg
-│   ├── demo_002.pdf
-│   ├── demo_003.mp3
-│   ├── demo_004.jpg
-│   ├── mhc-Publicizing_Your_Event.pdf
-│   ├── mhc-black.png
-│   ├── mhc-color.png
-│   ├── test.png
-│   ├── test1.jpg
-│   └── transcripts_full.zip
 ├── pages
 │   ├── about.md
 │   ├── browse.md
