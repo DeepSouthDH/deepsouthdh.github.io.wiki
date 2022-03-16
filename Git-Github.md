@@ -13,6 +13,8 @@ The following document will walk through the basic git commands and should act a
 
 You can now make changes to your code, however, best practice is to make a branch. This is done with `git branch -b mynewbranch`
 
+### Pushing / Merging
+
 Once you are done with the feature or bug you are working on, you are ready to push your code back into the main branch. To do so, `git add .` to add your updated code, `git commit -m "my message"` to tag your code, and `git push origin mynewbranch` to push your code to your branch. 
 
 You can then go to the github page and merge the branch manually via their interface. 
