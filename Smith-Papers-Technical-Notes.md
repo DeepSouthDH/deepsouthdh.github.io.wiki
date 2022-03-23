@@ -121,3 +121,15 @@ A truncated tree is below (snapshot taken on 3/16/22):
 │   └── timelinejs.md
 └── sitemap.xml
 ```
+A brief outline of this tree is below
+```
+* _data - contains the config csv files that control the look and feel of the site. It also contains the CSV, `smithpapers.csv` that contains the metadata for the site, links to AthenaCommons, and controls the information displayed on the site.
+* _includes - contains html files that should be considered components of larger html files. These are headers, footers, tables, etc.
+* _layouts - is where _includes files are compiled into base html pages.
+* _sass - contains a number of _sass files but the only one we focus on is custom.scss. This file contains our custom scss and indicates where we have overwritten base CB scss
+* _site - is the jekyll site. These files are overwritten by jekyll so making changes to them won't stick. 
+* assets - contains files related to base CB. N.B. Don't put images here -- put them in /objects/
+* docs - this is documentation related to CB. Good to review
+* objects - Per [CB documentation](https://collectionbuilder.github.io/cb-docs/docs/objects/), this folder should hold all digital objects
+* pages - these are markdown files for each page. They control text that is displayed on those pages. 
+```
