@@ -4,7 +4,7 @@ This page includes technical documentation about Collection Builder(CB). Looks h
 ***
 [CollectionBuilder](https://collectionbuilder.github.io/) (CB) is an open source tool for creating digital collection and exhibit websites that are driven by metadata and powered by modern static web technology.
 
-This iteration of the project uses the CB's [Github Pages](https://collectionbuilder.github.io/gh/) template. This flavor of CB provides free hosting on Github Pages and allows our static Jekyll projects to link out MUW's [Athena Commons repository](https://athenacommons.muw.edu/). 
+This iteration of the project uses the CB's [Github Pages](https://collectionbuilder.github.io/gh/) template. This flavor of CB provides free hosting on Github Pages and allows for quick and easy setup. We made some changes to the base code that allows for our static Jekyll projects to link out MUW's [Athena Commons repository](https://athenacommons.muw.edu/). This is because Github pages limits their free hosting to ~1GB of storage. By linking to our internal repository, we are constrained by Github's storage constraints. 
 
 Because CB Github Pages template requires that images be hosted on github, some tweaks were necessary to allow for custom linkage. This allows for external links to Athena Commons and downloading of the fully-transcribed text. We also included optional CB features such as [TimelineJS](https://collectionbuilder.github.io/cb-docs/docs/advanced/timelinejs/). Finally, we made stylistic changes to the site that streamlined its design. More granular notes regarding the code of smithpapers.github.io can be found on the [Smith Papers Technical Notes Page](https://github.com/DeepSouthDH/deepsouthdh.github.io/wiki/Smith-Papers-Technical-Notes).
 ***
